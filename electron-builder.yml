@@ -1,0 +1,13 @@
+appId: com.example.nextron
+productName: My Nextron App
+copyright: Copyright © 2018 Yoshihide Shiono
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - package.json
+  - app/**/*
+extraMetadata:
+  main: app/background.js
+  type: commonjs
+publish: null
